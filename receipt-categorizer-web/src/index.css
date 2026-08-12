@@ -1,0 +1,82 @@
+:root {
+  --paper: #faf6ee;
+  --paper-dim: #f1ebdc;
+  --ink: #24211d;
+  --ink-soft: #6b6355;
+  --stamp: #b5432a;
+  --stamp-dim: #e8d9c9;
+  --line: #ddd3bd;
+  --ok: #4a7c59;
+
+  --cat-groceries: #4a7c59;
+  --cat-dining: #b5432a;
+  --cat-transportation: #3b6ea5;
+  --cat-utilities: #7a5c9e;
+  --cat-shopping: #b5568a;
+  --cat-entertainment: #c99a2e;
+  --cat-healthcare: #a03e3e;
+  --cat-other: #8a7b62;
+
+  --display: "Space Grotesk", sans-serif;
+  --mono: "IBM Plex Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--display);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: var(--display);
+  cursor: pointer;
+}
+
+input,
+select {
+  font-family: var(--mono);
+}
+
+a {
+  color: inherit;
+}
+
+::selection {
+  background: var(--stamp-dim);
+}
+
+.mono {
+  font-family: var(--mono);
+}
+
+/* Perforated edge, receipt style */
+.tear-edge {
+  height: 10px;
+  background: linear-gradient(
+      -45deg,
+      transparent 6px,
+      var(--paper) 6px
+    ),
+    linear-gradient(45deg, transparent 6px, var(--paper) 6px);
+  background-size: 12px 12px;
+  background-position: bottom;
+  background-repeat: repeat-x;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
